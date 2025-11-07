@@ -1,0 +1,16 @@
+package JavaProject;
+import JavaProject.Information,*;
+ public class DisplayInfo{
+    public DisplayInfo(){ 
+    userData userInfo = new userData();
+    nameInfo = getName;
+    licenseInfo = getLicenseNumber;
+    System.out.println("name: "+ getName+"License: "+getLicenseNumber);
+
+    }
+
+    public static void main(String[] args){
+        new DisplayInfo();
+
+    }
+ }
